@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.npy
+large_train_70.csv
+large_val_15.csv
+large_test_15.csv
+train_clean.csv
+test_clean.csv
